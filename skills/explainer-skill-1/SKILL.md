@@ -38,7 +38,7 @@ Read the script (or Whisper word timestamps) and assign each beat to the matchin
 | Spoken Beat Type | Module to Load | Status |
 |---|---|---|
 | **Lists / 3-Step Breakdowns / Tool Stacks** | `modules/v1-list-carousel-3d.md` | Ready |
-| **Comparisons (A vs B) / Host + Live Data** | `modules/v2-compare-split.md` | Ready |
+| **Comparisons (A vs B) / Before–After** | `modules/v2-compare-split.md` | Planned |
 | **Process / Input → Output Pipelines** | `modules/v3-flow-pipeline.md` | Planned |
 | **Proof / UI / Screenshots / News Cutouts** | `modules/v4-proof-showcase.md` | Planned |
 | **Hooks / Big Numbers / Kinetic Quotes** | `modules/v5-impact-kinetic.md` | Planned |
