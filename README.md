@@ -16,6 +16,7 @@ A modular **16:9 (`1920×1080`, 30fps)** OpenFilm explainer video editing skill 
 skills/explainer-skill-1/
 ├── SKILL.md                      # Director: 5-layer contract, beat mapping, motion physics, SFX sync, QA
 ├── themes.md                     # Brand Theme Tokens (CSS variables + 5 presets + Custom Brand auto-adapt)
+├── assets/sfx/                   # Bundled CC0 SFX (from wyzowl/sfx-kit) with exact sync points
 └── modules/
     └── v1-list-carousel-3d.md    # Ready: Obsidian Liquid-Glass 3D Center-Stage Carousel
 ```

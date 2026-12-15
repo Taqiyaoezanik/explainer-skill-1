@@ -37,9 +37,11 @@ Given 3 beat timestamps `t1`, `t2`, `t3` and `easeOutExpo(x) = x === 1 ? 1 : 1 -
 
 ---
 
-## 3. SFX Sync Map
+## 3. SFX Sync Map (Bundled CC0 SFX from `assets/sfx/`)
 
-- `t1` → `popup.mp3` (`#t=0,0.36`, volume `0.46`)
-- `t2` → `whoosh.mp3` (`#t=0,0.28`, volume `0.50`)
-- `t3` → `whoosh.mp3` (`#t=0,0.28`, volume `0.50`)
-- Key phrase highlight → `stabilo.mp3` (`#t=0,0.44`, volume `0.48`, fired `0.03s` before sweep start)
+Place each SFX using `at = t_event - sync_point`:
+
+- `t1` (Card 1 enter) → `assets/sfx/pop-large-in.mp3` (`sync 0.011s`, `at = t1 - 0.011`, volume `0.85`)
+- `t2` (Card 1 → Left, Card 2 → Center) → `assets/sfx/whoosh-fast-medium.mp3` (`sync 0.096s`, `at = t2 - 0.096`, volume `0.90`)
+- `t3` (Card 2 → Right, Card 3 → Center) → `assets/sfx/whoosh-fast-medium.mp3` (`sync 0.096s`, `at = t3 - 0.096`, volume `0.90`)
+- Key phrase stabilo sweep → `assets/sfx/writing-highlighter.mp3` (`sync 0.000s`, `at = t_sweep`, volume `0.95`)

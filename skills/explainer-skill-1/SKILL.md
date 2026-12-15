@@ -61,12 +61,15 @@ Always read the corresponding file in `modules/` before coding that scene.
 
 - **Default Mix:** Clean **VO + Micro-SFX ONLY (no BGM)** unless background music is requested. Render with `--loudness=-14`.
 - **Single Unified VO:** Synthesize 1 continuous TTS voiceover (e.g. Gemini TTS accelerated `1.15×`, `48kHz mono pcm_s16le`), placed at `at="0.18"`, transcribed with `whisper-ctranslate2 --word_timestamps True`.
-- **Exact SFX Triggers:**
-  - `whoosh.mp3` → exact millisecond (`0.00s` offset) of `easeOutExpo` glide start.
-  - `popup.mp3` → exact millisecond of Card 1 entrance.
-  - `stabilo.mp3` → `0.03s` before highlight sweep starts.
-  - `shutter.mp3` → `0.04s` before scene cuts.
-  - Clamp every `#t=0,X` at least `0.04s` shorter than file duration; zero overlapping SFX on the same `<section>`.
+- **Bundled CC0 SFX Kit (`assets/sfx/` — sourced from [wyzowl/sfx-kit](https://github.com/wyzowl/sfx-kit), CC0 1.0 Public Domain):**
+  - Align every sound by subtracting its sync point from the visual event timestamp (`at = t_event - sync_point`):
+    - `assets/sfx/whoosh-fast-medium.mp3` (`0.25s`, sync `0.096s`) → card glide start (`at = t_glide - 0.096`)
+    - `assets/sfx/swipe-medium-firm.mp3` (`0.28s`, sync `0.000s`) → glass swipe alternative (`at = t_glide`)
+    - `assets/sfx/pop-large-in.mp3` (`0.11s`, sync `0.011s`) → Card 1 entrance (`at = t_enter - 0.011`)
+    - `assets/sfx/writing-highlighter.mp3` (`0.38s`, sync `0.000s`) → stabilo sweep (`at = t_sweep`)
+    - `assets/sfx/mechanical-shutter-light.mp3` (`0.11s`, sync `0.010s`) → scene cuts (`at = t_cut - 0.010`)
+  - Need more sounds? Browse all 320 CC0 sounds with sync points in `wyzowl/sfx-kit`.
+  - Clamp every `#t=0,X` at least `0.03s` shorter than file duration; zero overlapping SFX on the same `<section>`.
 
 ---
 
