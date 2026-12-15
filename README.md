@@ -1,23 +1,32 @@
 # explainer-skill-1
 
-An Agent Skill for producing **horizontal 16:9 (`1920×1080`, 30fps)** explainer videos in **OpenFilm** using:
+A modular **16:9 (`1920×1080`, 30fps)** OpenFilm explainer video editing skill built on a **5-layer architecture** — separating **Visual Modules** from **Brand Theme Tokens** so multiple creators and channels can mix visual styles without looking identical.
 
-- **Obsidian Dark Liquid-Glass Bento Cards** over a **Bright Studio White** stage
-- **3D Center-Stage Carousel Choreography** (Card 1 Center → Left, Card 2 Center → Right, Card 3 stays Center with depth-of-field blur & gentle breathing motion)
-- **Big Red-Accent `Space Grotesk` Editorial Headers**
-- **Real Official Brand Logos** (non-hallucinated, fetched from official sites / Iconify)
-- **1-Frame-Exact `easeOutExpo` SFX Sync** (`whoosh`, `popup`, `stabilo`, `shutter`)
-- **Realistic Anti-AI-Gloss Talking-Head** (`gflow` / Google Flow `omni-1.2-flash`) lip-synced word-by-word via **Whisper** onto a single unified TTS voiceover
+## Architecture
+
+```text
+skills/explainer-skill-1/
+├── SKILL.md                      # Director: 5-layer contract, beat mapping, motion physics, SFX sync, QA
+├── themes.md                     # Brand Theme Tokens (CSS variables + 5 presets + Custom Brand auto-adapt)
+└── modules/
+    ├── v1-list-carousel-3d.md    # Ready: Obsidian Liquid-Glass 3D Center-Stage Carousel
+    └── v2-compare-split.md       # Ready: Split-Screen Host + Live Comparison Panel
+```
+
+### Visual Modules Roadmap
+- ✅ **`v1-list-carousel-3d`** — 3D Center-Stage Carousel (`Center → Left`, `Center → Right`, `Stay Center`) with real official logos & 1-frame `easeOutExpo` SFX sync
+- ✅ **`v2-compare-split`** — Split-Screen Talking-Head + live before/after or audio-track comparison panel
+- 🔜 **`v3-flow-pipeline`** — Animated input → process → output pipeline
+- 🔜 **`v4-proof-showcase`** — 3D tilted UI / screenshot / editorial proof showcase with live scanner
+- 🔜 **`v5-impact-kinetic`** — High-impact kinetic typography & big-number callouts
 
 ## Install
-
-Using the `skills` CLI:
 
 ```bash
 npx skills add Taqiyaoezanik/explainer-skill-1
 ```
 
-Or copy `skills/explainer-skill-1/` directly into your agent's skills directory (`~/.agents/skills/explainer-skill-1/`).
+Or copy `skills/explainer-skill-1/` into your agent's skills directory (`~/.agents/skills/explainer-skill-1/`).
 
 ## Requirements
 
