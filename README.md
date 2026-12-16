@@ -4,6 +4,17 @@ A modular **OpenFilm** video creation & editing skill (`9:16` vertical & `16:9` 
 
 ---
 
+## 0. High-Retention Scriptwriting (`scriptwriting`)
+
+Start with a calm, credible, TTS-ready spoken script before generating footage or visuals:
+- **Zero fluff at second `0.0`:** Drop straight into a relatable scenario with concrete stakes (never *"Halo guys..."*).
+- **7-Part Narrative Arc:** Hook + Concrete Stakes → Credibility Anchor → Retention Lock (Open Loop / Roadmap) → Operational Steps → Guardrails → Optional Soft-Sell Bridge → Protection-Based Share CTA.
+- **TTS & Subtitle Rhythm:** Short 5–12 word sentences with clean breath pauses ready for `gflow voice tts` + kinetic subtitles.
+
+📖 Full guide & QA checklist: **[`skills/explainer-skill-1/modules/scriptwriting.md`](skills/explainer-skill-1/modules/scriptwriting.md)**
+
+---
+
 ## 1. Realistic Talking-Head Generation (`gflow`) + Filmic Color Grading
 
 Before editing, generate documentary-realistic, non-glossy Talking-Head clips (zero camera, zero mic, zero plastic AI skin) using Google Flow via [**`gflow-cli`**](https://github.com/ffroliva/gflow-cli) + unified TTS lip-sync + filmic grading:
@@ -61,12 +72,14 @@ skills/explainer-skill-1/
 ├── subtitles/
 │   └── kinetiq-1.md                # Ready: Kinetiq-1 editorial kinetic typography + vignette
 └── modules/
+    ├── scriptwriting.md            # Ready: High-retention VO scriptwriting & 7-part narrative arc
     ├── gflow-talking-head.md       # Ready: Realistic gflow generation + Smart Lip-Sync + Color Grading
     └── v1-list-carousel-3d.md      # Ready: Obsidian Liquid-Glass 3D Center-Stage Carousel
 ```
 
 ### Modules & Subtitles Roadmap
-- **Core Footage:**
+- **Core Production:**
+  - ✅ **`scriptwriting`** — High-retention VO scriptwriting (7-part arc, TTS rhythm, copy-paste phrases, protection-based CTA)
   - ✅ **`gflow-talking-head`** — Realistic `gflow` Talking-Head + wardrobe lock + Smart Still-vs-Walking Lip-Sync + Filmic Color Grading
 - **Pluggable Subtitles (`subtitles/`):**
   - ✅ **`subtitle-kinetiq-1`** — Mixed-scale center-chest kinetic typography, gold hero numbers, crimson ribbon, dim-blur closing

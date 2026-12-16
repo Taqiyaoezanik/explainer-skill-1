@@ -17,7 +17,8 @@ Every video is assembled from independent, pluggable layers:
 
 | Layer | Responsibility | Where It Lives |
 |---|---|---|
-| **0. Talking-Head & Grading** *(optional)* | Realistic `gflow` generation, wardrobe lock, Smart Lip-Sync, filmic color grading & vignette | `modules/gflow-talking-head.md` |
+| **0. Scriptwriting** *(optional)* | Calm, high-retention VO script, 7-part architecture & beat mapping | `modules/scriptwriting.md` |
+| **1. Talking-Head & Grading** *(optional)* | Realistic `gflow` generation, wardrobe lock, Smart Lip-Sync, filmic color grading & vignette | `modules/gflow-talking-head.md` |
 | **1. Beat Intent & Sequence** | Freely choose the order of Talking-Head & Visual Modules across the script | Mapped below |
 | **2. Visual Modules** | Stage layout & spatial choreography per beat | `modules/v*.md` |
 | **3. Subtitle Style** | Pluggable typography, vignette, emphasis pills & captions | `subtitles/*.md` |
@@ -27,6 +28,9 @@ Every video is assembled from independent, pluggable layers:
 ---
 
 ## 2. Step-by-Step Director Workflow
+
+### Step 0 — Write High-Retention VO Script (`modules/scriptwriting.md`)
+If starting from a topic or idea, read **`modules/scriptwriting.md`** to write a clean, TTS-ready spoken script (5–12 words/sentence, concrete stakes at second `0.0`, credibility anchor, operational steps, guardrails, and protection-based CTA).
 
 ### Step A — Footage & Grading (If Using AI Talking-Head)
 Read **`modules/gflow-talking-head.md`** to generate non-glossy Talking-Head clips via `gflow`, run Smart Lip-Sync (word-level for standing shots vs. 2–3 clause-level smooth anchors for walking shots), and bake the filmic color grade + optical vignette.
@@ -41,6 +45,7 @@ Read `themes.md` (custom brand or 5 built-in presets), then freely choose any se
 
 | Beat / Visual Type | Module to Load | Status |
 |---|---|---|
+| **High-Retention VO Scriptwriting** | `modules/scriptwriting.md` | Ready |
 | **Realistic Talking-Head + Color Grade** | `modules/gflow-talking-head.md` | Ready |
 | **Kinetiq Editorial Kinetic Subtitles** | `subtitles/kinetiq-1.md` | Ready |
 | **Lists / 3-Step Breakdowns / Tool Stacks** | `modules/v1-list-carousel-3d.md` | Ready |
