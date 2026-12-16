@@ -1,8 +1,43 @@
 # explainer-skill-1
 
-A modular **16:9 (`1920×1080`, 30fps)** OpenFilm explainer video editing skill built on a **5-layer architecture** — separating **Visual Modules** from **Brand Theme Tokens** so multiple creators and channels can mix visual styles without looking identical.
+A modular **OpenFilm** video creation & editing skill (`9:16` vertical & `16:9` horizontal, 30fps) built so creators can **generate realistic AI Talking-Head footage in `gflow`**, apply **filmic color grading & vignette**, pick **any subtitle style**, and freely **mix & sequence visual modules** in any order they want.
 
-## Visual Preview — `v1-list-carousel-3d`
+---
+
+## 1. Realistic Talking-Head Generation (`gflow`) + Filmic Color Grading
+
+Before editing, generate documentary-realistic, non-glossy Talking-Head clips (zero camera, zero mic, zero plastic AI skin) using Google Flow (`gflow`) + unified TTS lip-sync + filmic grading:
+
+1. **Character & Multi-Angle Identity (`0` credits):**
+   - Disable Flow's new Agent Mode in Flow Settings once per account so the classic composer is active.
+   - Register your character once with `gflow character create`, then pass **4 real multi-angle `--ref` photos** (`open-mouth`, `smile/teeth`, `left-profile`, `right-profile`) + optional **cropped outfit `--ref`** (`≤ 7` refs total).
+2. **Anti-AI-Gloss Prompt Locks (`omni-1.2-flash`, `4–10s`, `720p`):**
+   - Lock `50mm natural perspective`, `flat diffused natural overcast daylight`, `matte dry natural skin texture`, `real skin pores`, `real teeth`, `zero beautification`, `strictly no on-screen text/watermark/equipment`.
+   - **Hard-ban words:** never write `camera`, `tripod`, `HDR`, `cinematic gloss`, `oily`, or `beauty filter`.
+3. **Smart Lip-Sync (Still vs. Walking):**
+   - Synthesize **1 continuous TTS voiceover** (e.g. Gemini TTS `Schedar`, `1.00×` natural for 15–45s vlogs or `1.15×` for 60–95s explainers).
+   - **Standing-still shots:** word-level piecewise Whisper lip-sync (trimming initial Omni inhale).
+   - **Walking / moving-background shots:** 2–3 smooth clause-level anchors (`silencedetect`, uniform speed `~1.15×–1.28×`) so strides & bokeh never stutter.
+4. **Filmic Color Grading + Optical Vignette (`ffmpeg`):**
+   - Apply subtle teal-slate shadow / warm-skin balance + contrast + optical vignette (`vignette=angle=PI/5.2`) at `30fps`.
+
+📖 Full step-by-step commands & filtergraph: **[`skills/explainer-skill-1/modules/gflow-talking-head.md`](skills/explainer-skill-1/modules/gflow-talking-head.md)**
+
+---
+
+## 2. Subtitle Preview — `subtitle-kinetiq-1`
+
+![subtitle-kinetiq-1 preview](examples/subtitle-kinetiq-1-preview.gif)
+
+▶ **[Watch / Download Full 1080×1920 HD Demo with Audio (`examples/subtitle-kinetiq-1-demo.mp4`)](examples/subtitle-kinetiq-1-demo.mp4)**
+
+*100% Talking-Head (`gflow` multi-location: mountain → city walking → riverbank) with filmic color grading, cinematic radial vignette, Soft Float-Up Blur-In kinetic typography, `Instrument Serif` gold hero numbers (`25K`), crimson pills & headroom ribbon, dim-blur closing emphasis, and `snapZoom`.*
+
+📖 Full spec: **[`skills/explainer-skill-1/subtitles/kinetiq-1.md`](skills/explainer-skill-1/subtitles/kinetiq-1.md)**
+
+---
+
+## 3. Visual Preview — `v1-list-carousel-3d`
 
 ![v1-list-carousel-3d preview](examples/v1-carousel-3d-preview.gif)
 
@@ -10,23 +45,39 @@ A modular **16:9 (`1920×1080`, 30fps)** OpenFilm explainer video editing skill 
 
 *Obsidian Liquid-Glass Bento cards in a 3D Center-Stage Carousel (`Center → Left`, `Center → Right`, `Stay Center`) over a Bright Studio White stage, with real official brand logos and 1-frame-exact `easeOutExpo` SFX sync.*
 
-## Architecture
+📖 Full spec: **[`skills/explainer-skill-1/modules/v1-list-carousel-3d.md`](skills/explainer-skill-1/modules/v1-list-carousel-3d.md)**
+
+---
+
+## Composable Architecture (Mix Any Sequence!)
+
+Every layer is independent — run **100% Talking-Head + `subtitle-kinetiq-1`**, or **freely combine** Talking-Head, any subtitle style, and any visual modules in whatever order fits your script:
 
 ```text
 skills/explainer-skill-1/
-├── SKILL.md                      # Director: 5-layer contract, beat mapping, motion physics, SFX sync, QA
-├── themes.md                     # Brand Theme Tokens (CSS variables + 5 presets + Custom Brand auto-adapt)
-├── assets/sfx/                   # Bundled CC0 SFX (from wyzowl/sfx-kit) with exact sync points
+├── SKILL.md                        # Director: 5-layer contract, sequence composer, SFX sync, QA
+├── themes.md                       # Brand Theme Tokens (CSS variables + 5 presets + Custom Brand)
+├── assets/sfx/                     # Bundled CC0 SFX (from wyzowl/sfx-kit) with exact sync points
+├── subtitles/
+│   └── kinetiq-1.md                # Ready: Kinetiq-1 editorial kinetic typography + vignette
 └── modules/
-    └── v1-list-carousel-3d.md    # Ready: Obsidian Liquid-Glass 3D Center-Stage Carousel
+    ├── gflow-talking-head.md       # Ready: Realistic gflow generation + Smart Lip-Sync + Color Grading
+    └── v1-list-carousel-3d.md      # Ready: Obsidian Liquid-Glass 3D Center-Stage Carousel
 ```
 
-### Visual Modules Roadmap
-- ✅ **`v1-list-carousel-3d`** — 3D Center-Stage Carousel (`Center → Left`, `Center → Right`, `Stay Center`) with real official logos & 1-frame `easeOutExpo` SFX sync
-- 🔜 **`v2-compare-split`** — High-craft comparison / before-after module (in design)
-- 🔜 **`v3-flow-pipeline`** — Animated input → process → output pipeline
-- 🔜 **`v4-proof-showcase`** — 3D tilted UI / screenshot / editorial proof showcase
-- 🔜 **`v5-impact-kinetic`** — High-impact kinetic typography & big-number callouts
+### Modules & Subtitles Roadmap
+- **Core Footage:**
+  - ✅ **`gflow-talking-head`** — Realistic `gflow` Talking-Head + wardrobe lock + Smart Still-vs-Walking Lip-Sync + Filmic Color Grading
+- **Pluggable Subtitles (`subtitles/`):**
+  - ✅ **`subtitle-kinetiq-1`** — Mixed-scale center-chest kinetic typography, gold hero numbers, crimson ribbon, dim-blur closing
+  - 🔜 **`subtitle-cinema-clean`** — Minimalist movie-style lower-third subtitles for film series & trailers
+  - 🔜 **`subtitle-karaoke-pop`** — Fast word-by-word active-highlight captions
+- **Visual Modules (`modules/`):**
+  - ✅ **`v1-list-carousel-3d`** — 3D Center-Stage Carousel (`Center → Left`, `Center → Right`, `Stay Center`) with real official logos & 1-frame `easeOutExpo` SFX sync
+  - 🔜 **`v2-compare-split`** — High-craft comparison / before-after module
+  - 🔜 **`v3-flow-pipeline`** — Animated input → process → output pipeline
+  - 🔜 **`v4-proof-showcase`** — 3D tilted UI / screenshot / editorial proof showcase
+  - 🔜 **`v5-impact-kinetic`** — High-impact kinetic typography & big-number callouts
 
 ## Install
 

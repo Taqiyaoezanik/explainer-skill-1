@@ -1,49 +1,55 @@
 ---
 name: explainer-skill-1
-description: Modular 16:9 (1920x1080) OpenFilm explainer video editing system built on a 5-layer architecture (Beat Intent, Visual Modules, Motion Physics, Brand Theme Tokens, and 1-Frame-Exact SFX Sync). Combines proven visual modules (3D Center-Stage Carousel, Split-Screen Host/Compare) with customizable brand themes, real official brand logos, and realistic Anti-AI-Gloss Talking-Head lip-sync via Whisper.
+description: Modular OpenFilm video creation & editing system (9:16 vertical & 16:9 horizontal) combining realistic Anti-AI-Gloss Talking-Head generation (gflow + Smart Still-vs-Walking Lip-Sync + Filmic Color Grading), pluggable subtitle styles (subtitle-kinetiq-1 and extensible), customizable Brand Theme Tokens, 1-frame-exact CC0 SFX sync, and composable Visual Modules (v1-list-carousel-3d and extensible) that creators can mix in any sequence.
 ---
 
-# Explainer Skill 1 — Modular 16:9 OpenFilm Editing System
+# Explainer Skill 1 — Modular OpenFilm Creation & Editing System
 
-A modular, brand-agnostic production system for **horizontal 16:9 (`1920×1080`, 30fps)** explainer videos rendered deterministically in **OpenFilm**.
+A modular, brand-agnostic production system for **9:16 vertical (`1080×1920`)** and **16:9 horizontal (`1920×1080`)** videos rendered deterministically at `30fps` in **OpenFilm**.
 
-Instead of a rigid single-look template, this skill separates **Motion & Layout (`modules/`)** from **Brand Colors & Typography (`themes.md`)**, so different creators and channels can mix visual modules while keeping their own unique brand identity.
+Creators can use **100% Talking-Head + any Subtitle Module**, or **freely mix & sequence** Talking-Head footage, Subtitle Modules (`subtitles/`), Visual Modules (`modules/`), and Brand Themes (`themes.md`) in any order.
 
 ---
 
-## 1. The 5-Layer Editing Formula
+## 1. Composable Layers
 
-Every scene is assembled from 5 independent layers:
+Every video is assembled from independent, pluggable layers:
 
 | Layer | Responsibility | Where It Lives |
 |---|---|---|
-| **1. Beat Intent** | What the spoken sentence is doing (*List*, *Compare*, *Process*, *Proof*, *Impact*) | Mapped below |
-| **2. Visual Module** | The stage layout & spatial choreography for that beat | `modules/*.md` |
-| **3. Motion Physics** | Easing (`easeOutExpo` / `easeOutQuint`), idle breathing, depth-of-field | This `SKILL.md` |
+| **0. Talking-Head & Grading** *(optional)* | Realistic `gflow` generation, wardrobe lock, Smart Lip-Sync, filmic color grading & vignette | `modules/gflow-talking-head.md` |
+| **1. Beat Intent & Sequence** | Freely choose the order of Talking-Head & Visual Modules across the script | Mapped below |
+| **2. Visual Modules** | Stage layout & spatial choreography per beat | `modules/v*.md` |
+| **3. Subtitle Style** | Pluggable typography, vignette, emphasis pills & captions | `subtitles/*.md` |
 | **4. Brand Theme** | Stage background, card surface, primary/highlight accent, font pair | `themes.md` |
-| **5. Audio & SFX Sync** | Unified TTS VO backbone + 1-frame-exact micro-SFX | This `SKILL.md` |
+| **5. Audio & SFX Sync** | Unified TTS VO backbone + 1-frame-exact CC0 micro-SFX | `assets/sfx/` + this `SKILL.md` |
 
 ---
 
 ## 2. Step-by-Step Director Workflow
 
-### Step A — Lock Brand Theme First (`themes.md`)
-Before writing HTML/CSS, read `themes.md` and ask the user (or infer from their brand assets):
-- Do they have a custom brand color / logo / font? If yes, map it to the CSS variables in `themes.md`.
-- Otherwise, select one of the **5 built-in presets** (`Crimson Studio`, `Ocean Tech`, `Emerald Clean`, `Warm Editorial`, `Noir Gold`) so no two channels look identical.
+### Step A — Footage & Grading (If Using AI Talking-Head)
+Read **`modules/gflow-talking-head.md`** to generate non-glossy Talking-Head clips via `gflow`, run Smart Lip-Sync (word-level for standing shots vs. 2–3 clause-level smooth anchors for walking shots), and bake the filmic color grade + optical vignette.
 
-### Step B — Map Script Beats to Visual Modules (`modules/`)
-Read the script (or Whisper word timestamps) and assign each beat to the matching module — never repeat the same static layout across an entire video:
+### Step B — Pick Subtitle Style (`subtitles/`)
+Choose which subtitle module to layer over Talking-Head / scenes:
+- **`subtitles/kinetiq-1.md`** *(Ready)* — Mixed-scale center-chest kinetic typography (`Soft Float-Up Blur-In`), gold `Instrument Serif` hero numbers, crimson pills & headroom ribbon, dim-blur closing, radial vignette.
+- Future subtitle modules (`cinema-clean`, `karaoke-pop`, etc.) plug into the same `window.film.frame(t)` contract.
 
-| Spoken Beat Type | Module to Load | Status |
+### Step C — Lock Brand Theme (`themes.md`) & Map Sequence (`modules/`)
+Read `themes.md` (custom brand or 5 built-in presets), then freely choose any sequence of Talking-Head and Visual Modules:
+
+| Beat / Visual Type | Module to Load | Status |
 |---|---|---|
+| **Realistic Talking-Head + Color Grade** | `modules/gflow-talking-head.md` | Ready |
+| **Kinetiq Editorial Kinetic Subtitles** | `subtitles/kinetiq-1.md` | Ready |
 | **Lists / 3-Step Breakdowns / Tool Stacks** | `modules/v1-list-carousel-3d.md` | Ready |
 | **Comparisons (A vs B) / Before–After** | `modules/v2-compare-split.md` | Planned |
 | **Process / Input → Output Pipelines** | `modules/v3-flow-pipeline.md` | Planned |
 | **Proof / UI / Screenshots / News Cutouts** | `modules/v4-proof-showcase.md` | Planned |
 | **Hooks / Big Numbers / Kinetic Quotes** | `modules/v5-impact-kinetic.md` | Planned |
 
-Always read the corresponding file in `modules/` before coding that scene.
+Always read the corresponding module file before coding that scene.
 
 ---
 
