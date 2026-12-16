@@ -1,6 +1,6 @@
 # Core Module: Realistic Talking-Head Generation (`gflow`) + Smart Lip-Sync + Filmic Color Grading
 
-Generate documentary-realistic, non-glossy AI Talking-Head clips (no camera, no mic, no plastic AI skin) via Google Flow (`gflow video r2v --model omni-1.2-flash`), lock lip-sync to a single unified TTS voiceover, and apply a clean filmic color grade + optical vignette. Works for both **9:16 vertical** and **16:9 horizontal** compositions.
+Generate documentary-realistic, non-glossy AI Talking-Head clips (no camera, no mic, no plastic AI skin) via Google Flow using [**`gflow-cli`**](https://github.com/ffroliva/gflow-cli) (`gflow video r2v --model omni-1.2-flash`), lock lip-sync to a single unified TTS voiceover, and apply a clean filmic color grade + optical vignette. Works for both **9:16 vertical** and **16:9 horizontal** compositions.
 
 ---
 

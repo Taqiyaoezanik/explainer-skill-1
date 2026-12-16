@@ -6,7 +6,7 @@ A modular **OpenFilm** video creation & editing skill (`9:16` vertical & `16:9` 
 
 ## 1. Realistic Talking-Head Generation (`gflow`) + Filmic Color Grading
 
-Before editing, generate documentary-realistic, non-glossy Talking-Head clips (zero camera, zero mic, zero plastic AI skin) using Google Flow (`gflow`) + unified TTS lip-sync + filmic grading:
+Before editing, generate documentary-realistic, non-glossy Talking-Head clips (zero camera, zero mic, zero plastic AI skin) using Google Flow via [**`gflow-cli`**](https://github.com/ffroliva/gflow-cli) + unified TTS lip-sync + filmic grading:
 
 1. **Character & Multi-Angle Identity (`0` credits):**
    - Disable Flow's new Agent Mode in Flow Settings once per account so the classic composer is active.
@@ -92,7 +92,7 @@ Or copy `skills/explainer-skill-1/` into your agent's skills directory (`~/.agen
 - [OpenFilm](https://openfilm.dev) (`npx -y openfilm@latest`)
 - `ffmpeg` / `ffprobe`
 - Local Whisper (`whisper-ctranslate2`) for word-level timestamps & lip-sync
-- Optional: `gflow` CLI (Google Flow) + Gemini TTS for no-camera Talking-Head & VO generation
+- Optional: [`gflow-cli`](https://github.com/ffroliva/gflow-cli) (Google Flow CLI) + Gemini TTS for no-camera Talking-Head & VO generation
 
 ## License
 
