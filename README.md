@@ -48,6 +48,18 @@ Before editing, generate documentary-realistic, non-glossy Talking-Head clips (z
 
 ---
 
+## 2B. Subtitle Preview — `negative-kinetiq`
+
+![negative-kinetiq preview](examples/negative-kinetiq-preview.gif)
+
+▶ **[Watch / Download Full 1920×1080 HD Demo with Audio (`examples/negative-kinetiq-demo.mp4`)](examples/negative-kinetiq-demo.mp4)**
+
+*Full-color 16:9 Talking-Head (`gflow` locked room, 1 camera direction per shot: smooth zoom-out → pan-right → return center) with **negative-tone (`mix-blend-mode: difference`)** `Inter` 500 per-letter typing + `Instrument Serif` italic accents rendered via a **zero-jitter 2x Offscreen Canvas** engine and zero-ducking `laptop_typing` + `click_enter` SFX.*
+
+📖 Full spec: **[`skills/explainer-skill-1/subtitles/negative-kinetiq.md`](skills/explainer-skill-1/subtitles/negative-kinetiq.md)**
+
+---
+
 ## 3. Visual Preview — `v1-list-carousel-3d`
 
 ![v1-list-carousel-3d preview](examples/v1-carousel-3d-preview.gif)
@@ -70,7 +82,8 @@ skills/explainer-skill-1/
 ├── themes.md                       # Brand Theme Tokens (CSS variables + 5 presets + Custom Brand)
 ├── assets/sfx/                     # Bundled CC0 SFX (from wyzowl/sfx-kit) with exact sync points
 ├── subtitles/
-│   └── kinetiq-1.md                # Ready: Kinetiq-1 editorial kinetic typography + vignette
+│   ├── kinetiq-1.md                # Ready: Kinetiq-1 editorial kinetic typography + vignette
+│   └── negative-kinetiq.md         # Ready: Negative-tone difference-blended 2x Canvas per-letter typing
 └── modules/
     ├── scriptwriting.md            # Ready: High-retention VO scriptwriting & 7-part narrative arc
     ├── gflow-talking-head.md       # Ready: Realistic gflow generation + Smart Lip-Sync + Color Grading
@@ -83,6 +96,7 @@ skills/explainer-skill-1/
   - ✅ **`gflow-talking-head`** — Realistic `gflow` Talking-Head + wardrobe lock + Smart Still-vs-Walking Lip-Sync + Filmic Color Grading
 - **Pluggable Subtitles (`subtitles/`):**
   - ✅ **`subtitle-kinetiq-1`** — Mixed-scale center-chest kinetic typography, gold hero numbers, crimson ribbon, dim-blur closing
+  - ✅ **`negative-kinetiq`** — Negative-tone (`mix-blend-mode: difference`) per-letter typing + italic serif accents via zero-jitter 2x Canvas + `laptop_typing` & `click_enter` SFX
   - 🔜 **`subtitle-cinema-clean`** — Minimalist movie-style lower-third subtitles for film series & trailers
   - 🔜 **`subtitle-karaoke-pop`** — Fast word-by-word active-highlight captions
 - **Visual Modules (`modules/`):**

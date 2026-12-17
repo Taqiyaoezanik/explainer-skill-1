@@ -38,6 +38,7 @@ Read **`modules/gflow-talking-head.md`** to generate non-glossy Talking-Head cli
 ### Step B — Pick Subtitle Style (`subtitles/`)
 Choose which subtitle module to layer over Talking-Head / scenes:
 - **`subtitles/kinetiq-1.md`** *(Ready)* — Mixed-scale center-chest kinetic typography (`Soft Float-Up Blur-In`), gold `Instrument Serif` hero numbers, crimson pills & headroom ribbon, dim-blur closing, radial vignette.
+- **`subtitles/negative-kinetiq.md`** *(Ready)* — Negative-tone (`mix-blend-mode: difference`) per-letter typing (`Inter` 500 + `Instrument Serif` italic) rendered via 2x Offscreen Canvas for zero-jitter continuous slow zoom + tactile `laptop_typing` & `click_enter` SFX.
 - Future subtitle modules (`cinema-clean`, `karaoke-pop`, etc.) plug into the same `window.film.frame(t)` contract.
 
 ### Step C — Lock Brand Theme (`themes.md`) & Map Sequence (`modules/`)
@@ -48,6 +49,7 @@ Read `themes.md` (custom brand or 5 built-in presets), then freely choose any se
 | **High-Retention VO Scriptwriting** | `modules/scriptwriting.md` | Ready |
 | **Realistic Talking-Head + Color Grade** | `modules/gflow-talking-head.md` | Ready |
 | **Kinetiq Editorial Kinetic Subtitles** | `subtitles/kinetiq-1.md` | Ready |
+| **Negative-Tone Per-Letter Typing Subtitles** | `subtitles/negative-kinetiq.md` | Ready |
 | **Lists / 3-Step Breakdowns / Tool Stacks** | `modules/v1-list-carousel-3d.md` | Ready |
 | **Comparisons (A vs B) / Before–After** | `modules/v2-compare-split.md` | Planned |
 | **Process / Input → Output Pipelines** | `modules/v3-flow-pipeline.md` | Planned |
