@@ -1,6 +1,6 @@
 ---
 name: explainer-skill-1
-description: Modular OpenFilm video creation & editing system (9:16 vertical & 16:9 horizontal) combining realistic Anti-AI-Gloss Talking-Head generation (gflow + Smart Still-vs-Walking Lip-Sync + Filmic Color Grading), pluggable subtitle styles (subtitle-kinetiq-1 and extensible), customizable Brand Theme Tokens, 1-frame-exact CC0 SFX sync, and composable Visual Modules (v1-list-carousel-3d and extensible) that creators can mix in any sequence.
+description: Modular OpenFilm video creation & editing system (9:16 vertical & 16:9 horizontal, 30fps) combining high-retention scriptwriting, realistic Anti-AI-Gloss Talking-Head generation (gflow + Smart Still-vs-Walking Lip-Sync + Filmic Color Grading), pluggable subtitle engines (subtitle-kinetiq-1, zero-jitter 2x Canvas negative-kinetiq, and extensible), customizable Brand Theme Tokens, zero-ducking 1-frame-exact SFX sync, and composable Visual Modules (v1-list-carousel-3d, v4-editorial-proof, and extensible) that creators can mix in any sequence.
 ---
 
 # Explainer Skill 1 — Modular OpenFilm Creation & Editing System

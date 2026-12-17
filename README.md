@@ -1,6 +1,6 @@
 # explainer-skill-1
 
-A modular **OpenFilm** video creation & editing skill (`9:16` vertical & `16:9` horizontal, 30fps) built so creators can **generate realistic AI Talking-Head footage in `gflow`**, apply **filmic color grading & vignette**, pick **any subtitle style**, and freely **mix & sequence visual modules** in any order they want.
+A modular **OpenFilm** video creation & editing skill (`9:16` vertical & `16:9` horizontal, 30fps) for AI-assisted explainers and tech/editorial videos. Combine **high-retention scriptwriting**, **realistic AI Talking-Head generation (`gflow`) + filmic color grading**, **pluggable subtitle engines** (`subtitle-kinetiq-1`, zero-jitter 2x Canvas `negative-kinetiq`), **composable visual modules** (`v1-list-carousel-3d`, `v4-editorial-proof`), and **zero-ducking 1-frame SFX sync** in any sequence you want.
 
 ---
 
@@ -86,7 +86,7 @@ Before editing, generate documentary-realistic, non-glossy Talking-Head clips (z
 
 ## Composable Architecture (Mix Any Sequence!)
 
-Every layer is independent — run **100% Talking-Head + `subtitle-kinetiq-1`**, or **freely combine** Talking-Head, any subtitle style, and any visual modules in whatever order fits your script:
+Every layer is independent — run **100% Talking-Head + any subtitle style (`subtitle-kinetiq-1` or `negative-kinetiq`)**, or **freely combine** Talking-Head, subtitles, and visual modules (`v1-list-carousel-3d`, `v4-editorial-proof`, etc.) in whatever order fits your script:
 
 ```text
 skills/explainer-skill-1/
@@ -132,7 +132,7 @@ Or copy `skills/explainer-skill-1/` into your agent's skills directory (`~/.agen
 - [OpenFilm](https://openfilm.dev) (`npx -y openfilm@latest`)
 - `ffmpeg` / `ffprobe`
 - Local Whisper (`whisper-ctranslate2`) for word-level timestamps & lip-sync
-- Optional: [`gflow-cli`](https://github.com/ffroliva/gflow-cli) (Google Flow CLI) + Gemini TTS for no-camera Talking-Head & VO generation
+- Optional: [`gflow-cli`](https://github.com/ffroliva/gflow-cli) (Google Flow CLI) + ElevenLabs (`eleven_v4`) / Gemini TTS for no-camera Talking-Head & VO generation
 
 ## License
 
