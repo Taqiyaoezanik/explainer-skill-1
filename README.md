@@ -72,6 +72,18 @@ Before editing, generate documentary-realistic, non-glossy Talking-Head clips (z
 
 ---
 
+## 3B. Visual Preview — `v4-editorial-proof`
+
+![v4-editorial-proof preview](examples/v4-editorial-proof-preview.gif)
+
+▶ **[Watch / Download Full 1920×1080 HD Demo with Audio (`examples/v4-editorial-proof-demo.mp4`)](examples/v4-editorial-proof-demo.mp4)**
+
+*Warm editorial magazine-paper (`#F5F0E6 → #E2D9C9`) proof showcase for real tweets, benchmark tables, and document citations — featuring non-stop `easeOutExpo` zoom & creep (zero dead frames), single-focal-point macro pans, and 1-pixel ruler-verified yellow multiply stabilos.*
+
+📖 Full spec: **[`skills/explainer-skill-1/modules/v4-editorial-proof.md`](skills/explainer-skill-1/modules/v4-editorial-proof.md)**
+
+---
+
 ## Composable Architecture (Mix Any Sequence!)
 
 Every layer is independent — run **100% Talking-Head + `subtitle-kinetiq-1`**, or **freely combine** Talking-Head, any subtitle style, and any visual modules in whatever order fits your script:
@@ -87,7 +99,8 @@ skills/explainer-skill-1/
 └── modules/
     ├── scriptwriting.md            # Ready: High-retention VO scriptwriting & 7-part narrative arc
     ├── gflow-talking-head.md       # Ready: Realistic gflow generation + Smart Lip-Sync + Color Grading
-    └── v1-list-carousel-3d.md      # Ready: Obsidian Liquid-Glass 3D Center-Stage Carousel
+    ├── v1-list-carousel-3d.md      # Ready: Obsidian Liquid-Glass 3D Center-Stage Carousel
+    └── v4-editorial-proof.md       # Ready: Warm Paper Tweet/Benchmark Proof + 1-Pixel Yellow Stabilos
 ```
 
 ### Modules & Subtitles Roadmap
@@ -103,7 +116,7 @@ skills/explainer-skill-1/
   - ✅ **`v1-list-carousel-3d`** — 3D Center-Stage Carousel (`Center → Left`, `Center → Right`, `Stay Center`) with real official logos & 1-frame `easeOutExpo` SFX sync
   - 🔜 **`v2-compare-split`** — High-craft comparison / before-after module
   - 🔜 **`v3-flow-pipeline`** — Animated input → process → output pipeline
-  - 🔜 **`v4-proof-showcase`** — 3D tilted UI / screenshot / editorial proof showcase
+  - ✅ **`v4-editorial-proof`** — Warm editorial paper tweet/benchmark table proof with non-stop `easeOutExpo` zoom & 1-pixel yellow multiply stabilos
   - 🔜 **`v5-impact-kinetic`** — High-impact kinetic typography & big-number callouts
 
 ## Install

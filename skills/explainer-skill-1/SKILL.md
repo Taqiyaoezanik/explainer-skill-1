@@ -53,7 +53,7 @@ Read `themes.md` (custom brand or 5 built-in presets), then freely choose any se
 | **Lists / 3-Step Breakdowns / Tool Stacks** | `modules/v1-list-carousel-3d.md` | Ready |
 | **Comparisons (A vs B) / Before–After** | `modules/v2-compare-split.md` | Planned |
 | **Process / Input → Output Pipelines** | `modules/v3-flow-pipeline.md` | Planned |
-| **Proof / UI / Screenshots / News Cutouts** | `modules/v4-proof-showcase.md` | Planned |
+| **Proof / Tweet / Benchmark Table Showcase** | `modules/v4-editorial-proof.md` | Ready |
 | **Hooks / Big Numbers / Kinetic Quotes** | `modules/v5-impact-kinetic.md` | Planned |
 
 Always read the corresponding module file before coding that scene.
